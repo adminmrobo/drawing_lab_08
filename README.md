@@ -51,7 +51,7 @@
 표정 작법서 2장 실천편 「6가지 기본 감정 그리는 법」(p.45~94)의 원리만 참고했습니다. 책의 그림·문장·도식·구성 순서는 옮기지 않았고, 연구실 캐릭터와 직접 움직이는 실험으로 새로 만들었습니다. 세기 손잡이·번짐 층·눈물의 무게 등 숫자는 원리를 보이기 위한 예시값입니다. 학술 출처는 각 페이지 바닥글에 있습니다.
 
 ## 그림
-그림 138장(표지 10장 픽셀풍 + 본문·실습·연습·실패 128장 애니풍)의 Genspark 요청문은 `docs/` 의 zip에 있습니다. 그림이 오기 전에는 '그림 준비 중' 자리로 두며, 실험은 그림 없이도 모두 동작합니다.
+그림 138장(표지 10장 픽셀풍 + 본문·실습·연습·실패 128장 애니풍)을 모두 실었습니다. 122장은 Genspark로, 실패와 고친 그림 16장은 GPT 이미지로 만들었으며(2026-12-04), 요청문은 `docs/` 의 zip에 있습니다. 실험은 그림 없이도 모두 동작합니다.
 
 ## 빌드와 점검
 ```
@@ -116,7 +116,7 @@ This series is available in the Korean original and six translations.
 Only the principles were drawn from Chapter 2 (practice) of the expression craft book, 'How to Draw the Six Basic Emotions' (pp. 45–94). The book's drawings, sentences, diagrams, and sequence were not reproduced; they were rebuilt as experiments with the lab's characters. Numbers such as the intensity dial, overflow layer, and weight of tears are example values to show the principles. Academic sources are listed in each page's footer.
 
 ## Figure
-The Genspark request texts for the 138 pictures (10 pixel-style cover images + 128 anime-style body, practice, exercise, and failure pictures) are in the zip in `docs/`. Until the pictures arrive, a 'image in preparation' placeholder is shown; the experiments work fully without pictures.
+All 138 pictures (10 pixel-style cover images + 128 anime-style body, practice, exercise, and failure pictures) are included. 122 were made with Genspark and the 16 failure and corrected pictures with GPT Image (2026-12-04); the request texts are in the zip in `docs/`. The experiments work fully without pictures.
 
 ## Build and check
 ```
@@ -181,7 +181,7 @@ The character names, settings, and pictures may not be used without permission f
 仅参考了《表情作法书》第2章实践篇「6种基本情绪的画法」（p.45~94）的原理。书中的画作、文句、图示及编排顺序未直接借用，而是以研究室角色和可直接操作的实验重新构建。强度旋钮·扩散层·泪水的重量等数字为说明原理而设的示例值。学术出处见各页脚注。
 
 ## 图
-138张画作（封面10张像素风 + 正文·实操·练习·失败128张动画风）的Genspark请求文本见`docs/`的zip中。画作未到之前以“画作准备中”占位，实验即使没有画作也全部可以运行。
+138张画作（封面10张像素风 + 正文·实操·练习·失败128张动画风）已全部刊载。其中122张由Genspark制作，失败与修正的画16张由GPT Image制作（2026-12-04），请求文本见`docs/`的zip中。实验即使没有画作也全部可以运行。
 
 ## 构建与检查
 ```
@@ -246,7 +246,7 @@ python3 build/check_missions.py  # 연습장 미션 판정 (로컬 서버 8765)
 表情の作法書 第2章 実践編「6つの基本感情の描き方」（p.45〜94）の原理だけを参考にしました。本の絵・文・図・構成順は写していません。研究室のキャラクターと直接動かす実験として新しく作りました。強さのつまみ・にじみの層・涙の重さなどの数字は、原理を示すための例示値です。学術の出典は各ページの最後にあります。
 
 ## 図
-絵138枚（表紙10枚のドット絵 + 本文・実習・練習・失敗の128枚のアニメ風）のGensparkの依頼文は `docs/` のzipにあります。絵が届くまでは「絵の準備中」の枠にしておき、実験は絵がなくてもすべて動きます。
+絵138枚（表紙10枚のドット絵 + 本文・実習・練習・失敗の128枚のアニメ風）をすべて載せました。122枚はGensparkで、失敗と直した絵16枚はGPT Imageで作り（2026-12-04）、依頼文は `docs/` のzipにあります。実験は絵がなくてもすべて動きます。
 
 ## ビルドと点検
 ```
@@ -311,7 +311,7 @@ Bu seriya koreys asl nusxasi va 6 ta chet tilidagi nashrda koʻrish mumkin.
 Ifodalar chizish qoʻllanmasining 2-bob amaliy qismi «Oltita asosiy hissni chizish usuli» (b.45–94) dan faqat tamoyil olingan. Kitobning rasmlari, matni, sxemalari va tartibi koʻchirilmagan; laboratoriya qahramonlari bilan jonli tajribalar yangidan yaratilgan. Kuch dastasi, tarqalish qatlami, koʻz yoshi ogʻirligi kabi raqamlar tamoyilni koʻrsatish uchun namunaviy qiymatlar. Ilmiy manbalar har bir sahifa pastidagi izohda.
 
 ## Rasm
-138 ta rasm (muqova 10 ta piksel uslubi + asosiy matn, amaliy, mashq va xato 128 ta anime uslubi) ning Genspark soʻrovlari `docs/` dagi zip faylida. Rasm kelguncha 'rasm tayyorlanmoqda' oʻrni qoldiriladi; tajribalar rasmsiz ham ishlaydi.
+138 ta rasmning barchasi (muqova 10 ta piksel uslubi + asosiy matn, amaliy, mashq va xato 128 ta anime uslubi) joylashtirilgan. 122 tasi Genspark bilan, xato va tuzatilgan 16 tasi GPT Image bilan yaratilgan (2026-12-04); soʻrovlar `docs/` dagi zip faylida. Tajribalar rasmsiz ham ishlaydi.
 
 ## Qurish va tekshirish
 ```
@@ -376,7 +376,7 @@ Qahramon nomi, sozlamalari va rasmlari muallif Ahn Sangsunning ruxsatisiz ishlat
 Использован только принцип второй главы практического руководства по выражению лица «6 базовых эмоций» (стр. 45–94). Изображения, формулировки, схемы и порядок глав книги не переносились — эксперименты с персонажами созданы заново. Числа вроде ручки силы, слоя растекания и веса слёз — демонстрационные значения. Научные источники указаны внизу каждой страницы.
 
 ## Рисунок
-Текст запросов для 138 картинок Genspark (обложки 10 пиксельных + 128 аниме в тексте, заданиях, упражнениях и сбоях) лежит в zip в `docs/`. До появления картинок стоит пометка «картинка готовится»; эксперименты работают и без картинок.
+Все 138 картинок (обложки 10 пиксельных + 128 аниме в тексте, заданиях, упражнениях и сбоях) уже на месте. 122 созданы в Genspark, а 16 картинок сбоев и исправлений — в GPT Image (2026-12-04); тексты запросов лежат в zip в `docs/`. Эксперименты работают и без картинок.
 
 ## Сборка и проверка
 ```
@@ -441,7 +441,7 @@ Loạt bài này có bản gốc tiếng Hàn và sáu bản ngoại ngữ.
 Chỉ tham khảo nguyên lý của chương 2 phần thực hành "Cách vẽ sáu cảm xúc cơ bản" (tr.45~94) của sách hướng dẫn biểu cảm. Không chép hình, văn bản, sơ đồ hay thứ tự của sách; làm mới bằng nhân vật phòng thí nghiệm và các thí nghiệm chuyển động trực tiếp. Các con số như núm cường độ·lớp lan·trọng lượng nước mắt là giá trị ví dụ để trình bày nguyên lý. Nguồn học thuật ở chân trang của từng phần.
 
 ## Hình
-Yêu cầu Genspark cho 138 tranh (10 tranh bìa theo phong cách pixel + 128 tranh phần chính·thực hành·luyện tập·thất bại theo phong cách anime) nằm trong zip ở `docs/`. Trước khi có tranh, để chỗ 'đang chuẩn bị tranh'; thí nghiệm đều hoạt động cả khi không có tranh.
+Đã đăng đủ 138 tranh (10 tranh bìa theo phong cách pixel + 128 tranh phần chính·thực hành·luyện tập·thất bại theo phong cách anime). 122 tranh làm bằng Genspark, 16 tranh thất bại và sửa lỗi làm bằng GPT Image (2026-12-04); yêu cầu nằm trong zip ở `docs/`. Thí nghiệm đều hoạt động cả khi không có tranh.
 
 ## Xây dựng và kiểm tra
 ```
