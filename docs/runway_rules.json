@@ -1,6 +1,6 @@
 {
  "title": "런웨이 — AI에게 건네는 드로잉 규칙 · 구조 먼저 그리기 연구실 08 · 감정 세기 편",
- "version": "1.0",
+ "version": "1.1",
  "source": "https://adminmrobo.github.io/drawing_lab_08/runway.html",
  "baseline": [
   {
@@ -45,7 +45,7 @@
      "en_reinforced": "At strong intensity joy spreads to the body: shoulders up, both fists raised above the shoulders."
     }
    ],
-   "final": "s2 (후보)",
+   "final": "s2",
    "final_prompt": "Illustration, vertical 2:3.\nAnime style illustration, clean line art, soft cel shading, bright colors.\nScene: a bright white fashion runway inside a research lab (camera flashes from the audience), soft daylight, a few audience silhouettes far in the background. Framing: knee-up shot, the face large and clearly visible.\nCharacter: Haru: woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes.\nOutfit: yellow blouse and white wide trousers.\nPose: joy at strong intensity: laughing, eyes squeezed into arcs, both fists up.\nPRIORITY DRAWING RULES — follow each one exactly:\n1. Key signal of joy first: cheeks pushed up under the eyes; then the rest of the face follows.\n2. Strong intensity (1.0, example value) = the SAME joy signal at maximum: eyes squeezed into upward arcs, mouth wide open laughing; never switch to another emotion.\n3. At strong intensity joy spreads to the body: shoulders up, both fists raised above the shoulders.\nBefore finishing, check rules 1-3 one by one, then check the character's fixed features listed above.\nAll characters are adult women in their twenties, adult proportions of about 7 heads tall.\nNo nudity, no underwear, no see-through clothing, no emphasis on specific body parts.\nNo school uniforms or school clothing; skirts at knee length or longer.\nNot resembling any real person or famous character; no text, numbers or logos in the image."
   },
   "sia": {
@@ -72,7 +72,7 @@
      "en_reinforced": "Medium intensity = normal contrast: clear but soft shadows under the brows and chin."
     }
    ],
-   "final": "s2 (후보)",
+   "final": "s2",
    "final_prompt": "Illustration, vertical 2:3.\nAnime style illustration, clean line art, soft cel shading, bright colors.\nScene: a bright white fashion runway inside a research lab (camera flashes from the audience), soft daylight, a few audience silhouettes far in the background. Framing: knee-up shot, the face large and clearly visible.\nCharacter: Sia: woman in her twenties, long jet-black straight hair, no hair accessories, gray eyes, small silver earrings.\nOutfit: black blazer dress below the knee.\nPose: surprise at medium intensity: eyebrows up, eyes wide, jaw dropped a little, one hand raised.\nPRIORITY DRAWING RULES — follow each one exactly:\n1. Surprise key signal: both eyebrows raised into arches, upper lids fully open showing white above the iris, jaw dropped.\n2. Medium intensity (0.6, example value): jaw dropped about one finger width only, one hand raised to chest height, body otherwise still.\n3. Medium intensity = normal contrast: clear but soft shadows under the brows and chin.\nBefore finishing, check rules 1-3 one by one, then check the character's fixed features listed above.\nAll characters are adult women in their twenties, adult proportions of about 7 heads tall.\nNo nudity, no underwear, no see-through clothing, no emphasis on specific body parts.\nNo school uniforms or school clothing; skirts at knee length or longer.\nNot resembling any real person or famous character; no text, numbers or logos in the image."
   },
   "moa": {
@@ -99,10 +99,69 @@
      "en_reinforced": "The face shape, amber eyes, headband and the ribbon on her LEFT side stay identical to the character sheet."
     }
    ],
-   "final": "s2 (후보)",
+   "final": "s2",
    "final_prompt": "Illustration, vertical 2:3.\nAnime style illustration, clean line art, soft cel shading, bright colors.\nScene: a bright white fashion runway inside a research lab (camera flashes from the audience), soft daylight, a few audience silhouettes far in the background. Framing: knee-up shot, the face large and clearly visible.\nCharacter: Moa: woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes.\nOutfit: cream knit sweater and long skirt.\nPose: fear at light intensity: a small step back, hands together at the chest.\nPRIORITY DRAWING RULES — follow each one exactly:\n1. Fear key signal: eyes a little wider than normal, inner eyebrow ends raised and pulled together, lips tense.\n2. Light intensity (0.3, example value): only a small step back and hands together at the chest; soft flat light, no dramatic shadows.\n3. The face shape, amber eyes, headband and the ribbon on her LEFT side stay identical to the character sheet.\nBefore finishing, check rules 1-3 one by one, then check the character's fixed features listed above.\nAll characters are adult women in their twenties, adult proportions of about 7 heads tall.\nNo nudity, no underwear, no see-through clothing, no emphasis on specific body parts.\nNo school uniforms or school clothing; skirts at knee length or longer.\nNot resembling any real person or famous character; no text, numbers or logos in the image."
   }
  },
- "judging": {},
+ "judging": {
+  "s1": {
+   "haru": {
+    "rules": [
+     "o",
+     "o",
+     "~"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "sia": {
+    "rules": [
+     "o",
+     "o",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "moa": {
+    "rules": [
+     "o",
+     "o",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   }
+  },
+  "s2": {
+   "haru": {
+    "rules": [
+     "o",
+     "o",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "sia": {
+    "rules": [
+     "o",
+     "o",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   },
+   "moa": {
+    "rules": [
+     "o",
+     "o",
+     "o"
+    ],
+    "fixed": "o",
+    "base": "o"
+   }
+  }
+ },
  "note": "규칙 속 숫자는 예시값입니다."
 }

@@ -1,4 +1,4 @@
-# 런웨이 — AI에게 건네는 드로잉 규칙 v1.0
+# 런웨이 — AI에게 건네는 드로잉 규칙 v1.1
 
 > 구조 먼저 그리기 연구실 08 · 감정 세기 편 · 1관 마지막 장. 페이지: https://adminmrobo.github.io/drawing_lab_08/runway.html
 
@@ -27,7 +27,7 @@
    1세트: `Strong emotion spreads beyond the face.`  
    2세트: `At strong intensity joy spreads to the body: shoulders up, both fists raised above the shoulders.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
@@ -61,7 +61,7 @@ Not resembling any real person or famous character; no text, numbers or logos in
    1세트: `Match the shadow contrast to the intensity.`  
    2세트: `Medium intensity = normal contrast: clear but soft shadows under the brows and chin.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
@@ -95,7 +95,7 @@ Not resembling any real person or famous character; no text, numbers or logos in
    1세트: `Face shape and fixed features stay the same.`  
    2세트: `The face shape, amber eyes, headband and the ribbon on her LEFT side stay identical to the character sheet.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
