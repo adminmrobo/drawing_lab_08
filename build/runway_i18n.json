@@ -1,0 +1,314 @@
+{
+ "en": {
+  "short": "Structure-First Drawing Lab 08 · Emotion Intensity",
+  "theme": "key signals · one intensity dial · emotion spreading beyond the face",
+  "stage": "a runway with camera flashes going off",
+  "parts": [
+   "Part 1 Joy",
+   "Part 4 Surprise",
+   "Part 5 Fear",
+   "Part 7 Shadow and AI"
+  ],
+  "rules": {
+   "haru": [
+    "Put one key signal per emotion first — for joy, the cheeks rise under the eyes.",
+    "Intensity is a single dial — only the size of the same signal grows.",
+    "Strong emotion spreads beyond the face (shoulders, hands)."
+   ],
+   "sia": [
+    "Surprise: three arches and a dropping jaw.",
+    "Medium intensity is clear but not maximal.",
+    "Set the shadow contrast to match the intensity."
+   ],
+   "moa": [
+    "Fear: surprised eyes with sad eyebrows.",
+    "At light intensity the body barely moves.",
+    "The face shape and fixed features stay when the emotion changes."
+   ]
+  },
+  "weak": [
+   "attached an intensity number to each emotion",
+   "wrote the key signal part by part",
+   "wrote how far the body moves at strong intensity"
+  ],
+  "outfit": {
+   "haru": "yellow blouse (joy · strong)",
+   "sia": "black blazer dress (surprise · medium)",
+   "moa": "cream knit (fear · light)"
+  },
+  "comments": {
+   "x1": "Sia's outfit differs from the request, but the facial fixed features match.",
+   "x2": "Same signal, different intensity — strong, medium and light split neatly across the three.",
+   "x3": "The emotional intensity looks natural, not overdone.",
+   "teacher": "The only miss was Set 1 Haru's 'emotion spreads to the body' line. Writing 'both fists above the shoulders' fixed it."
+  },
+  "actual": {
+   "s1_haru": "A big laugh with eyes closed into arcs. Fists at chest height",
+   "s1_sia": "Raised brows and a slightly open mouth. The outfit came out as an apron dress",
+   "s1_moa": "Light fear, both hands together at the chest",
+   "s2_haru": "Both fists went above the shoulders",
+   "s2_sia": "Almost the same as Set 1",
+   "s2_moa": "Almost the same as Set 1"
+  }
+ },
+ "zh": {
+  "short": "先画结构的绘画实验室 08 · 情绪强度篇",
+  "theme": "关键信号 · 一个强度旋钮 · 溢出脸外的情绪",
+  "stage": "闪光灯此起彼伏的T台",
+  "parts": [
+   "第1部 喜悦",
+   "第4部 惊讶",
+   "第5部 恐惧",
+   "第7部 阴影与AI"
+  ],
+  "rules": {
+   "haru": [
+    "每种情绪先放一个关键信号 — 喜悦是眼睛下方脸颊上提。",
+    "强度只有一个旋钮 — 只放大同一个信号。",
+    "强烈的情绪会溢出到脸外（肩、手）。"
+   ],
+   "sia": [
+    "惊讶是三座山和下落的下巴。",
+    "中等强度清楚，但不到最大。",
+    "按强度定阴影对比。"
+   ],
+   "moa": [
+    "恐惧是惊讶的眼睛加悲伤的眉毛。",
+    "弱强度时身体几乎不动。",
+    "情绪变了，脸型和固定特征也不变。"
+   ]
+  },
+  "weak": [
+   "给每种情绪标上强度数字",
+   "按部位写出关键信号",
+   "写出强烈时身体动到哪里"
+  ],
+  "outfit": {
+   "haru": "黄色衬衫（喜悦 · 强）",
+   "sia": "黑色西装连衣裙（惊讶 · 中）",
+   "moa": "奶油色针织（恐惧 · 弱）"
+  },
+  "comments": {
+   "x1": "Sia的服装和要求不同，但脸部固定特征是对的。",
+   "x2": "同一信号只改强度 — 强、中、弱在三人身上分得很好。",
+   "x3": "情绪强度自然，不过火。",
+   "teacher": "漏掉的只有第1组Haru“情绪溢到身体”这一行。写成“两拳举过肩”就改过来了。"
+  },
+  "actual": {
+   "s1_haru": "眼睛笑成弧线的大笑。拳头在胸口高度",
+   "s1_sia": "眉毛上扬、嘴微张的惊讶。服装变成了围裙连衣裙",
+   "s1_moa": "双手合在胸前的轻微恐惧",
+   "s2_haru": "两只拳头举过了肩",
+   "s2_sia": "和第1组几乎一样",
+   "s2_moa": "和第1组几乎一样"
+  }
+ },
+ "ja": {
+  "short": "構造を先に描く研究室 08 · 感情の強さ編",
+  "theme": "鍵になるサイン · 強さのダイヤルひとつ · 顔の外へ広がる感情",
+  "stage": "フラッシュがたかれるランウェイ",
+  "parts": [
+   "第1部 喜び",
+   "第4部 驚き",
+   "第5部 恐れ",
+   "第7部 影とAI"
+  ],
+  "rules": {
+   "haru": [
+    "感情ごとに鍵のサインをひとつ先に入れる — 喜びは目の下の頬が上がる。",
+    "強さはダイヤルひとつ — 同じサインの大きさだけを上げる。",
+    "強い感情は顔の外（肩・手）へ広がる。"
+   ],
+   "sia": [
+    "驚きは3つの山と下がるあご。",
+    "中くらいの強さははっきり、でも最大ではない。",
+    "強さに合わせて影のコントラストを決める。"
+   ],
+   "moa": [
+    "恐れは驚きの目に悲しみの眉。",
+    "弱い強さでは体はほとんど動かない。",
+    "感情を変えても顔の形と固定値はそのまま。"
+   ]
+  },
+  "weak": [
+   "感情ごとに強さの数字を付けた",
+   "鍵のサインを部位ごとに書いた",
+   "強いときに体がどこまで動くかを書いた"
+  ],
+  "outfit": {
+   "haru": "黄色いブラウス（喜び・強）",
+   "sia": "黒いブレザーワンピース（驚き・中）",
+   "moa": "クリーム色のニット（恐れ・弱）"
+  },
+  "comments": {
+   "x1": "シアの衣装は頼んだものと違いますが、顔の固定値は合っています。",
+   "x2": "同じサインで強さだけ変える — 強・中・弱が3人にうまく分かれました。",
+   "x3": "感情の強さが行き過ぎず自然です。",
+   "teacher": "見落としは第1セットのハルの「感情が体へ広がる」1行だけ。「両こぶしを肩の上へ」と書いたら直りました。"
+  },
+  "actual": {
+   "s1_haru": "目が弓のように閉じる大笑い。こぶしは胸の高さ",
+   "s1_sia": "眉が上がり、口が少し開いた驚き。衣装はエプロンワンピースで出た",
+   "s1_moa": "両手を胸の前で合わせた弱い恐れ",
+   "s2_haru": "両こぶしが肩の上に上がった",
+   "s2_sia": "第1セットとほぼ同じ",
+   "s2_moa": "第1セットとほぼ同じ"
+  }
+ },
+ "ru": {
+  "short": "Лаборатория «Сначала структура» 08 · Сила эмоций",
+  "theme": "ключевой сигнал · одна ручка силы · эмоция, выходящая за пределы лица",
+  "stage": "подиум со вспышками камер",
+  "parts": [
+   "Часть 1 Радость",
+   "Часть 4 Удивление",
+   "Часть 5 Страх",
+   "Часть 7 Тень и ИИ"
+  ],
+  "rules": {
+   "haru": [
+    "Для каждой эмоции сначала один ключевой сигнал — у радости щёки поднимаются под глазами.",
+    "Сила — одна ручка: растёт только размер того же сигнала.",
+    "Сильная эмоция выходит за пределы лица (плечи, руки)."
+   ],
+   "sia": [
+    "Удивление — три дуги и опускающаяся челюсть.",
+    "Средняя сила — ясно, но не максимум.",
+    "Контраст теней подбирать по силе."
+   ],
+   "moa": [
+    "Страх — глаза удивления с бровями грусти.",
+    "При слабой силе тело почти не двигается.",
+    "Форма лица и постоянные черты не меняются вместе с эмоцией."
+   ]
+  },
+  "weak": [
+   "приписали каждой эмоции число силы",
+   "записали ключевой сигнал по частям лица",
+   "записали, насколько двигается тело при сильной эмоции"
+  ],
+  "outfit": {
+   "haru": "жёлтая блузка (радость · сильно)",
+   "sia": "чёрное платье-блейзер (удивление · средне)",
+   "moa": "кремовый свитер (страх · слабо)"
+  },
+  "comments": {
+   "x1": "Наряд Сии не тот, что заказан, но постоянные черты лица верны.",
+   "x2": "Один сигнал, разная сила — сильно, средне и слабо хорошо разошлись по трём моделям.",
+   "x3": "Сила эмоций естественная, без перегиба.",
+   "teacher": "Пропущена только строка Хару в наборе 1 — «эмоция переходит в тело». Написали «оба кулака выше плеч» — и исправилось."
+  },
+  "actual": {
+   "s1_haru": "Громкий смех, глаза закрыты дугами. Кулаки на уровне груди",
+   "s1_sia": "Брови подняты, рот приоткрыт. Наряд вышел платьем с фартуком",
+   "s1_moa": "Слабый страх, обе руки сложены у груди",
+   "s2_haru": "Оба кулака поднялись выше плеч",
+   "s2_sia": "Почти как набор 1",
+   "s2_moa": "Почти как набор 1"
+  }
+ },
+ "uz": {
+  "short": "Avval tuzilmani chizish laboratoriyasi 08 · His kuchi",
+  "theme": "kalit belgi · bitta kuch tutqichi · yuzdan tashqariga chiqqan his",
+  "stage": "kamera chaqnoqlari chaqnayotgan podium",
+  "parts": [
+   "1-qism Quvonch",
+   "4-qism Hayrat",
+   "5-qism Qo‘rquv",
+   "7-qism Soya va AI"
+  ],
+  "rules": {
+   "haru": [
+    "Har bir hisga avval bitta kalit belgi — quvonchda ko‘z ostidagi yonoqlar ko‘tariladi.",
+    "Kuch — bitta tutqich: faqat o‘sha belgining kattaligi oshadi.",
+    "Kuchli his yuzdan tashqariga (yelka, qo‘l) chiqadi."
+   ],
+   "sia": [
+    "Hayrat — uchta yoy va pastga tushgan jag‘.",
+    "O‘rtacha kuch aniq, lekin eng yuqori emas.",
+    "Soya kontrastini kuchga moslang."
+   ],
+   "moa": [
+    "Qo‘rquv — hayrat ko‘zlari va g‘am qoshlari.",
+    "Kuchsiz darajada tana deyarli qimirlamaydi.",
+    "His o‘zgarsa ham yuz shakli va o‘zgarmas belgilar saqlanadi."
+   ]
+  },
+  "weak": [
+   "har bir hisga kuch raqamini qo‘ydik",
+   "kalit belgini yuz qismlari bo‘yicha yozdik",
+   "kuchli hisda tana qayergacha harakatlanishini yozdik"
+  ],
+  "outfit": {
+   "haru": "sariq bluzka (quvonch · kuchli)",
+   "sia": "qora blazer-ko‘ylak (hayrat · o‘rta)",
+   "moa": "krem to‘qima (qo‘rquv · kuchsiz)"
+  },
+  "comments": {
+   "x1": "Sianing kiyimi so‘ralganidan farq qiladi, lekin yuz belgilari to‘g‘ri.",
+   "x2": "Bir belgi, turli kuch — kuchli, o‘rta va kuchsiz uchalasiga yaxshi taqsimlandi.",
+   "x3": "His kuchi oshirib yuborilmagan, tabiiy.",
+   "teacher": "O‘tkazib yuborilgani faqat 1-to‘plamdagi Haruning «his tanaga o‘tadi» qatori. «Ikki mushtni yelkadan yuqoriga» deb yozganda tuzaldi."
+  },
+  "actual": {
+   "s1_haru": "Ko‘zlari yoy bo‘lib yumilgan katta kulgi. Mushtlar ko‘krak balandligida",
+   "s1_sia": "Qoshlar ko‘tarilgan, og‘iz biroz ochiq hayrat. Kiyim fartukli ko‘ylak bo‘lib chiqdi",
+   "s1_moa": "Ikki qo‘lini ko‘ksida jamlagan kuchsiz qo‘rquv",
+   "s2_haru": "Ikki musht yelkadan yuqoriga ko‘tarildi",
+   "s2_sia": "1-to‘plam bilan deyarli bir xil",
+   "s2_moa": "1-to‘plam bilan deyarli bir xil"
+  }
+ },
+ "vi": {
+  "short": "Phòng thí nghiệm vẽ từ cấu trúc 08 · Cường độ cảm xúc",
+  "theme": "tín hiệu chính · một núm cường độ · cảm xúc tràn ra ngoài mặt",
+  "stage": "sàn diễn lóe đèn flash máy ảnh",
+  "parts": [
+   "Phần 1 Vui",
+   "Phần 4 Ngạc nhiên",
+   "Phần 5 Sợ hãi",
+   "Phần 7 Bóng và AI"
+  ],
+  "rules": {
+   "haru": [
+    "Mỗi cảm xúc đặt trước một tín hiệu chính — vui thì má dưới mắt nhô lên.",
+    "Cường độ là một núm vặn — chỉ tăng độ lớn của cùng tín hiệu.",
+    "Cảm xúc mạnh tràn ra ngoài mặt (vai, tay)."
+   ],
+   "sia": [
+    "Ngạc nhiên là ba vòng cung và cằm hạ xuống.",
+    "Cường độ vừa: rõ nhưng chưa tối đa.",
+    "Định tương phản bóng theo cường độ."
+   ],
+   "moa": [
+    "Sợ hãi là mắt ngạc nhiên với lông mày buồn.",
+    "Ở cường độ nhẹ, cơ thể hầu như không động.",
+    "Đổi cảm xúc thì dáng mặt và đặc điểm cố định vẫn giữ."
+   ]
+  },
+  "weak": [
+   "gắn con số cường độ cho từng cảm xúc",
+   "ghi tín hiệu chính theo từng bộ phận",
+   "ghi cơ thể chuyển động tới đâu khi cảm xúc mạnh"
+  ],
+  "outfit": {
+   "haru": "áo blouse vàng (vui · mạnh)",
+   "sia": "váy blazer đen (ngạc nhiên · vừa)",
+   "moa": "áo len kem (sợ · nhẹ)"
+  },
+  "comments": {
+   "x1": "Trang phục của Sia khác yêu cầu nhưng đặc điểm cố định trên mặt đúng.",
+   "x2": "Cùng tín hiệu, khác cường độ — mạnh, vừa, nhẹ chia đều đẹp cho ba người.",
+   "x3": "Cường độ cảm xúc tự nhiên, không quá đà.",
+   "teacher": "Chỉ sót dòng “cảm xúc tràn ra cơ thể” của Haru ở bộ 1. Viết “hai nắm tay giơ quá vai” là sửa được."
+  },
+  "actual": {
+   "s1_haru": "Cười lớn, mắt nhắm thành vòng cung. Nắm tay ở ngang ngực",
+   "s1_sia": "Mày nhướng, miệng hé ngạc nhiên. Trang phục ra váy tạp dề",
+   "s1_moa": "Sợ nhẹ, hai tay chắp trước ngực",
+   "s2_haru": "Hai nắm tay giơ quá vai",
+   "s2_sia": "Gần như bộ 1",
+   "s2_moa": "Gần như bộ 1"
+  }
+ }
+}
