@@ -26,7 +26,7 @@ def br(a,b): return f"{abs(math.degrees(math.atan2(b[1]-a[1],b[0]-a[0]))):.0f}°
 CLOSE="Framing: close-up portrait, the head fills most of the picture, cropped at the upper chest; not a full-body picture."
 UP="Framing: upper body from the top of the head to the waist, the figure fills the picture; not a full-body picture."
 FULL="Framing: full body, head to toe inside the frame, front view."
-FACE_EN="It is a facial expression map: red lines = eyebrows, blue shapes = eyes with filled blue irises, orange shape = mouth, golden dots = sweat drops, golden lines = tears, magenta lines = symbols such as blush, gloom or trembling, golden arrow = gaze direction, green = glasses, yellow = the character's right arm and hand, red limb with dots = left arm and hand, teal = face center and eye level, gray = outlines."
+FACE_EN="It is a facial expression map: red lines = eyebrows, blue shapes = eyes with filled blue irises, orange shape = mouth, golden dots = sweat drops, golden lines = tears, magenta lines = symbols such as blush, gloom or trembling, golden arrow = gaze direction, yellow = the character's right arm and hand, red limb with dots = left arm and hand, teal = face center and eye level, gray = outlines."
 META = dict(repo="drawing_lab_08", series="구조 먼저 그리기 연구실 08 · 감정 세기 편", short="감정 세기 편", h1="구조 분해 — 강한 감정에서 신호를 꺼낸다",
  desc="강한 감정을 그린 완성 그림 6장에서 눈, 눈썹, 입의 크기를 재고, 그 값을 문장으로 옮겨 다시 만듭니다.",
  lead="감정이 세지면 부품이 얼마나 움직일까요? 기쁨, 분노, 슬픔, 놀람, 공포, 혐오의 강한 얼굴을 하나씩 골라 어느 부품이 가장 크게 움직였는지 찾아봅니다.",
@@ -81,3 +81,7 @@ dict(id="yuck",key="st08_yuck",img="d6_1b",vb="120 30 340 510",name="혐오 — 
  fix=("고개가 정면에 가까워 피하는 느낌이 약합니다.","The head is turned slightly away while the eyes look back at the viewer."),
  to="모아로 옮기기",who=MOA+CARD,ref="moa_anime_base.png",fr=CLOSE,why="부드러운 인물에게서도 한쪽만 찌푸린 표정이 나오는지 봅니다."),
 ]
+
+# 결과
+for _i in ITEMS:
+    if _i["id"] in ['joy']: _i["g"] = [x for x in _i["s"] if not (x[0] == "path" and x[2] == "T" and x[3] == 5)]  # 안경 없는 인물로 옮기므로 안경 선을 뺀다
