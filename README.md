@@ -116,7 +116,7 @@ This series is available in the Korean original and six translations.
 Only the principles were drawn from Chapter 2 (practice) of the expression craft book, 'How to Draw the Six Basic Emotions' (pp. 45–94). The book's drawings, sentences, diagrams, and sequence were not reproduced; they were rebuilt as experiments with the lab's characters. Numbers such as the intensity dial, overflow layer, and weight of tears are example values to show the principles. Academic sources are listed in each page's footer.
 
 ## Figure
-All 138 pictures (10 pixel-style cover images + 128 anime-style body, practice, exercise, and failure pictures) are included. 122 were made with Genspark and the 16 failure and corrected pictures with GPT Image (2026-12-04); the request texts are in the zip in `docs/`. The experiments work fully without pictures.
+그림 138장(표지 10장 픽셀풍 + 본문·실습·연습·실패 128장 애니풍)을 모두 실었습니다. 122장은 Genspark로, 실패와 고친 그림 16장은 GPT 이미지로 만들었으며(2026-12-04), 요청문은 `docs/` 의 zip에 있습니다. 실험은 그림 없이도 모두 동작합니다.
 
 ## Build and check
 ```
@@ -181,7 +181,7 @@ The character names, settings, and pictures may not be used without permission f
 仅参考了《表情作法书》第2章实践篇「6种基本情绪的画法」（p.45~94）的原理。书中的画作、文句、图示及编排顺序未直接借用，而是以研究室角色和可直接操作的实验重新构建。强度旋钮·扩散层·泪水的重量等数字为说明原理而设的示例值。学术出处见各页脚注。
 
 ## 图
-138张画作（封面10张像素风 + 正文·实操·练习·失败128张动画风）已全部刊载。其中122张由Genspark制作，失败与修正的画16张由GPT Image制作（2026-12-04），请求文本见`docs/`的zip中。实验即使没有画作也全部可以运行。
+그림 138장(표지 10장 픽셀풍 + 본문·실습·연습·실패 128장 애니풍)을 모두 실었습니다. 122장은 Genspark로, 실패와 고친 그림 16장은 GPT 이미지로 만들었으며(2026-12-04), 요청문은 `docs/` 의 zip에 있습니다. 실험은 그림 없이도 모두 동작합니다.
 
 ## 构建与检查
 ```
@@ -246,7 +246,7 @@ python3 build/check_missions.py  # 연습장 미션 판정 (로컬 서버 8765)
 表情の作法書 第2章 実践編「6つの基本感情の描き方」（p.45〜94）の原理だけを参考にしました。本の絵・文・図・構成順は写していません。研究室のキャラクターと直接動かす実験として新しく作りました。強さのつまみ・にじみの層・涙の重さなどの数字は、原理を示すための例示値です。学術の出典は各ページの最後にあります。
 
 ## 図
-絵138枚（表紙10枚のドット絵 + 本文・実習・練習・失敗の128枚のアニメ風）をすべて載せました。122枚はGensparkで、失敗と直した絵16枚はGPT Imageで作り（2026-12-04）、依頼文は `docs/` のzipにあります。実験は絵がなくてもすべて動きます。
+그림 138장(표지 10장 픽셀풍 + 본문·실습·연습·실패 128장 애니풍)을 모두 실었습니다. 122장은 Genspark로, 실패와 고친 그림 16장은 GPT 이미지로 만들었으며(2026-12-04), 요청문은 `docs/` 의 zip에 있습니다. 실험은 그림 없이도 모두 동작합니다.
 
 ## ビルドと点検
 ```
@@ -311,7 +311,7 @@ Bu seriya koreys asl nusxasi va 6 ta chet tilidagi nashrda koʻrish mumkin.
 Ifodalar chizish qoʻllanmasining 2-bob amaliy qismi «Oltita asosiy hissni chizish usuli» (b.45–94) dan faqat tamoyil olingan. Kitobning rasmlari, matni, sxemalari va tartibi koʻchirilmagan; laboratoriya qahramonlari bilan jonli tajribalar yangidan yaratilgan. Kuch dastasi, tarqalish qatlami, koʻz yoshi ogʻirligi kabi raqamlar tamoyilni koʻrsatish uchun namunaviy qiymatlar. Ilmiy manbalar har bir sahifa pastidagi izohda.
 
 ## Rasm
-138 ta rasmning barchasi (muqova 10 ta piksel uslubi + asosiy matn, amaliy, mashq va xato 128 ta anime uslubi) joylashtirilgan. 122 tasi Genspark bilan, xato va tuzatilgan 16 tasi GPT Image bilan yaratilgan (2026-12-04); soʻrovlar `docs/` dagi zip faylida. Tajribalar rasmsiz ham ishlaydi.
+그림 138장(표지 10장 픽셀풍 + 본문·실습·연습·실패 128장 애니풍)을 모두 실었습니다. 122장은 Genspark로, 실패와 고친 그림 16장은 GPT 이미지로 만들었으며(2026-12-04), 요청문은 `docs/` 의 zip에 있습니다. 실험은 그림 없이도 모두 동작합니다.
 
 ## Qurish va tekshirish
 ```
@@ -376,7 +376,7 @@ Qahramon nomi, sozlamalari va rasmlari muallif Ahn Sangsunning ruxsatisiz ishlat
 Использован только принцип второй главы практического руководства по выражению лица «6 базовых эмоций» (стр. 45–94). Изображения, формулировки, схемы и порядок глав книги не переносились — эксперименты с персонажами созданы заново. Числа вроде ручки силы, слоя растекания и веса слёз — демонстрационные значения. Научные источники указаны внизу каждой страницы.
 
 ## Рисунок
-Все 138 картинок (обложки 10 пиксельных + 128 аниме в тексте, заданиях, упражнениях и сбоях) уже на месте. 122 созданы в Genspark, а 16 картинок сбоев и исправлений — в GPT Image (2026-12-04); тексты запросов лежат в zip в `docs/`. Эксперименты работают и без картинок.
+그림 138장(표지 10장 픽셀풍 + 본문·실습·연습·실패 128장 애니풍)을 모두 실었습니다. 122장은 Genspark로, 실패와 고친 그림 16장은 GPT 이미지로 만들었으며(2026-12-04), 요청문은 `docs/` 의 zip에 있습니다. 실험은 그림 없이도 모두 동작합니다.
 
 ## Сборка и проверка
 ```
@@ -441,7 +441,7 @@ Loạt bài này có bản gốc tiếng Hàn và sáu bản ngoại ngữ.
 Chỉ tham khảo nguyên lý của chương 2 phần thực hành "Cách vẽ sáu cảm xúc cơ bản" (tr.45~94) của sách hướng dẫn biểu cảm. Không chép hình, văn bản, sơ đồ hay thứ tự của sách; làm mới bằng nhân vật phòng thí nghiệm và các thí nghiệm chuyển động trực tiếp. Các con số như núm cường độ·lớp lan·trọng lượng nước mắt là giá trị ví dụ để trình bày nguyên lý. Nguồn học thuật ở chân trang của từng phần.
 
 ## Hình
-Đã đăng đủ 138 tranh (10 tranh bìa theo phong cách pixel + 128 tranh phần chính·thực hành·luyện tập·thất bại theo phong cách anime). 122 tranh làm bằng Genspark, 16 tranh thất bại và sửa lỗi làm bằng GPT Image (2026-12-04); yêu cầu nằm trong zip ở `docs/`. Thí nghiệm đều hoạt động cả khi không có tranh.
+그림 138장(표지 10장 픽셀풍 + 본문·실습·연습·실패 128장 애니풍)을 모두 실었습니다. 122장은 Genspark로, 실패와 고친 그림 16장은 GPT 이미지로 만들었으며(2026-12-04), 요청문은 `docs/` 의 zip에 있습니다. 실험은 그림 없이도 모두 동작합니다.
 
 ## Xây dựng và kiểm tra
 ```
@@ -454,13 +454,3 @@ python3 build/check_missions.py  # 연습장 미션 판정 (로컬 서버 8765)
 ```
 
 Tên nhân vật·thiết lập·tranh không được dùng khi chưa có sự cho phép của tác giả Ahn Sangsun. Tranh nhân vật: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions).
-
-## 마지막 장 · 런웨이 — AI에게 건네는 드로잉 규칙 (2026-12-05)
-
-- `runway.html` — 하루(형태)·시아(표현)·모아(마감)가 이 편의 원리를 규칙 카드 3줄씩으로 AI에게 건네고, 규칙 그대로(1세트)와 보강판(2세트)을 그려 X1·X2·X3·작화선생이 심사한 뒤 최종 프롬프트를 독자에게 넘기는 1관 공통 장.
-- 다시 만들기: `python3 build/runway.py` (원본 `build/runway_series.json`, 규칙 묶음 `docs/runway_rules.json`·`docs/RUNWAY_RULES.md`, 그림 요청문 `docs/runway_jobs.jsonl`). build.py로 목차를 다시 만든 뒤에는 한 번 더 돌린다.
-- 1관 통합 드로잉 규칙서: https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/runway_all.html
-- 외국어판: `runway.en.html` 등 6개 언어(원본 `build/runway_i18n.json`, 화면 글 `build/runway_ui.py`). 심사 결과는 `build/runway_series.json`의 judging·comments·final·actual.
-
-## 구조 분해 페이지
-완성 그림 6장을 구조로 분해해 겹쳐 보고, 프롬프트로 옮겨 다시 만드는 페이지: `structure.html` (`python3 build/structure_page.py`로 생성, `build.py`를 다시 돌린 뒤에는 이 파일도 다시 실행)
