@@ -52,7 +52,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Joy at 100%. The eyes close in a curve and the corners of the mouth rise. Moa smiles with her mouth closed.",
+    "Set \"Strength\" to 30%, 60% and 130% to go from a smile to a big laugh."
+   ],
+   "zh": [
+    "强度 100% 的喜悦。眼睛弯弯闭起，嘴角上扬。茉雅闭着嘴笑。",
+    "把“强度”设为 30%、60%、130%，从微笑过渡到大笑。"
+   ],
+   "ja": [
+    "強さ100%の喜びです。目が弧を描いて閉じ、口角が上がります。モアは口を閉じて笑います。",
+    "「強さ」を30%、60%、130%に変え、微笑みから大笑いまでつなげてみてください。"
+   ],
+   "uz": [
+    "100% kuchdagi quvonch. Koʻzlar yoysimon yumilib, ogʻiz burchaklari koʻtariladi. Moa ogʻzini yumib kuladi.",
+    "«Kuchi»ni 30%, 60% va 130% qilib, tabassumdan qahqahagacha oʻting."
+   ],
+   "ru": [
+    "Радость на 100%. Глаза закрыты дугой, уголки рта подняты. Моа улыбается с закрытым ртом.",
+    "Поставьте «Силу» на 30%, 60% и 130% — от улыбки до смеха."
+   ],
+   "vi": [
+    "Niềm vui ở 100%. Mắt nhắm cong lại, khóe miệng nhếch lên. Moa ngậm miệng cười.",
+    "Đặt \"Cường độ\" ở 30%, 60%, 130% để đi từ mỉm cười đến cười lớn."
+   ]
+  }
  },
  "02_anger.html": {
   "see": "세기 100%의 분노입니다. 눈썹 안쪽이 내려와 눈에 가까워졌습니다.",
@@ -107,7 +133,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Anger at 100%. The inner ends of the eyebrows drop close to the eyes.",
+    "Set \"Strength\" to 30% and 130% and compare the distance between eyebrows and eyes."
+   ],
+   "zh": [
+    "强度 100% 的愤怒。眉毛内侧下压，靠近眼睛。",
+    "把“强度”设为 30% 和 130%，比较眉毛与眼睛的距离。"
+   ],
+   "ja": [
+    "強さ100%の怒りです。眉の内側が下がり、目に近づいています。",
+    "「強さ」を30%と130%に変え、眉と目の距離を比べてください。"
+   ],
+   "uz": [
+    "100% kuchdagi gʻazab. Qoshlarning ichki uchi tushib, koʻzga yaqinlashgan.",
+    "«Kuchi»ni 30% va 130% qilib, qosh bilan koʻz orasidagi masofani solishtiring."
+   ],
+   "ru": [
+    "Гнев на 100%. Внутренние края бровей опустились к глазам.",
+    "Поставьте «Силу» на 30% и 130% и сравните расстояние между бровями и глазами."
+   ],
+   "vi": [
+    "Cơn giận ở 100%. Đầu trong lông mày hạ xuống sát mắt.",
+    "Đặt \"Cường độ\" ở 30% và 130%, so sánh khoảng cách giữa lông mày và mắt."
+   ]
+  }
  },
  "03_sad.html": {
   "see": "세기 100%의 슬픔입니다. 눈썹 안쪽이 올라가고 입꼬리가 내려갔습니다.",
@@ -162,7 +214,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Sadness at 100%. The inner eyebrows rise and the corners of the mouth fall.",
+    "In \"Adjust one by one\", raise only \"Tears\" and compare it with raising the strength."
+   ],
+   "zh": [
+    "强度 100% 的悲伤。眉毛内侧上扬，嘴角下垂。",
+    "在“逐项调整”中只提高“眼泪”，与提高强度时比较。"
+   ],
+   "ja": [
+    "強さ100%の悲しみです。眉の内側が上がり、口角が下がっています。",
+    "「一つずつ調節する」で「涙」だけを上げ、強さを上げたときとの違いを比べてください。"
+   ],
+   "uz": [
+    "100% kuchdagi qaygʻu. Qoshlarning ichi koʻtarilib, ogʻiz burchaklari tushgan.",
+    "«Birma-bir sozlash»da faqat «Koʻz yoshi»ni oshirib, kuchini oshirgandagi holat bilan solishtiring."
+   ],
+   "ru": [
+    "Грусть на 100%. Внутренние края бровей подняты, уголки рта опущены.",
+    "В «Настроить по отдельности» добавьте только «Слёзы» и сравните с увеличением силы."
+   ],
+   "vi": [
+    "Nỗi buồn ở 100%. Đầu trong lông mày nhếch lên, khóe miệng trễ xuống.",
+    "Ở \"Chỉnh từng phần\", chỉ tăng \"Nước mắt\" và so với khi tăng cường độ."
+   ]
+  }
  },
  "04_surprise.html": {
   "see": "세기 100%의 놀람입니다. 눈썹이 올라가고 입이 세로로 열렸습니다.",
@@ -217,7 +295,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Surprise at 100%. The eyebrows rise and the mouth opens vertically.",
+    "Raise \"Strength\" to 130% and see how much further the eyebrows and mouth move."
+   ],
+   "zh": [
+    "强度 100% 的惊讶。眉毛上扬，嘴竖着张开。",
+    "把“强度”提高到 130%，看眉毛和嘴又移动了多少。"
+   ],
+   "ja": [
+    "強さ100%の驚きです。眉が上がり、口が縦に開いています。",
+    "「強さ」を130%に上げ、眉と口がさらにどれだけ動くか見てください。"
+   ],
+   "uz": [
+    "100% kuchdagi hayrat. Qoshlar koʻtarilgan, ogʻiz boʻyiga ochilgan.",
+    "«Kuchi»ni 130% ga oshirib, qosh va ogʻiz yana qancha siljishini koʻring."
+   ],
+   "ru": [
+    "Удивление на 100%. Брови подняты, рот открыт вертикально.",
+    "Поднимите «Силу» до 130% и посмотрите, насколько дальше сдвинутся брови и рот."
+   ],
+   "vi": [
+    "Ngạc nhiên ở 100%. Lông mày nhướng lên, miệng mở theo chiều dọc.",
+    "Tăng \"Cường độ\" lên 130% và xem lông mày, miệng di chuyển thêm bao nhiêu."
+   ]
+  }
  },
  "05_fear.html": {
   "see": "세기 100%의 두려움입니다. 크게 뜬 눈은 놀람을 닮았고, 안쪽이 올라간 눈썹은 슬픔을 닮았습니다.",
@@ -272,7 +376,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Fear at 100%. The wide eyes resemble surprise, and the raised inner eyebrows resemble sadness.",
+    "Press Surprise, Sadness and Fear in turn and find which parts fear borrows."
+   ],
+   "zh": [
+    "强度 100% 的恐惧。睁大的眼睛像惊讶，内侧上扬的眉毛像悲伤。",
+    "依次点击惊讶、悲伤、恐惧，找出恐惧借用了哪些部位。"
+   ],
+   "ja": [
+    "強さ100%の恐れです。大きく見開いた目は驚きに、内側が上がった眉は悲しみに似ています。",
+    "表情で驚き、悲しみ、恐れを順に押し、どの部分を借りてきたか探してください。"
+   ],
+   "uz": [
+    "100% kuchdagi qoʻrquv. Katta ochilgan koʻz hayratga, ichi koʻtarilgan qosh qaygʻuga oʻxshaydi.",
+    "Hayrat, Qaygʻu va Qoʻrquvni navbat bilan bosib, qaysi qismlar olinganini toping."
+   ],
+   "ru": [
+    "Страх на 100%. Широко раскрытые глаза похожи на удивление, а поднятые внутри брови — на грусть.",
+    "Нажмите по очереди «Удивление», «Грусть», «Страх» и найдите, что страх у них позаимствовал."
+   ],
+   "vi": [
+    "Nỗi sợ ở 100%. Mắt mở to giống ngạc nhiên, lông mày nhếch ở đầu trong giống buồn.",
+    "Bấm lần lượt Ngạc nhiên, Buồn, Sợ và tìm xem nỗi sợ mượn bộ phận nào."
+   ]
+  }
  },
  "06_disgust.html": {
   "see": "세기 100%의 혐오입니다. 고개를 돌리고 눈을 가늘게 떴습니다. 코와 입가의 주름은 인형에 없습니다.",
@@ -327,6 +457,32 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Disgust at 100%. The head turns away and the eyes narrow. The doll has no wrinkles at the nose or mouth.",
+    "In \"Adjust one by one\", return the head's \"Turn\" to 0 and see how much of the avoiding feeling goes away."
+   ],
+   "zh": [
+    "强度 100% 的厌恶。头转开，眼睛眯起。人偶没有鼻子和嘴边的皱纹。",
+    "在“逐项调整”中把头部的“转动”恢复为 0，看回避感减少多少。"
+   ],
+   "ja": [
+    "強さ100%の嫌悪です。顔をそむけ、目を細めています。鼻や口元のしわは人形にはありません。",
+    "「一つずつ調節する」で首の「回す」を0に戻し、避ける感じがどれだけ減るか見てください。"
+   ],
+   "uz": [
+    "100% kuchdagi jirkanish. Bosh burilgan, koʻzlar qisilgan. Burun va ogʻiz atrofidagi ajinlar qoʻgʻirchoqda yoʻq.",
+    "«Birma-bir sozlash»da bosh «Burish»ini 0 ga qaytarib, qochish hissi qancha kamayishini koʻring."
+   ],
+   "ru": [
+    "Отвращение на 100%. Голова отвёрнута, глаза сужены. Морщин у носа и рта у куклы нет.",
+    "В «Настроить по отдельности» верните «Поворот» головы к 0 и посмотрите, насколько слабее станет отстранённость."
+   ],
+   "vi": [
+    "Ghê tởm ở 100%. Đầu quay đi và mắt nheo lại. Búp bê không có nếp nhăn ở mũi và quanh miệng.",
+    "Ở \"Chỉnh từng phần\", đưa \"Xoay\" của đầu về 0 và xem cảm giác né tránh giảm bao nhiêu."
+   ]
+  }
  }
 }
