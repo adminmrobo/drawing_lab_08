@@ -53,7 +53,7 @@
 ## 그림
 그림 138장(표지 10장 픽셀풍 + 본문·실습·연습·실패 128장 애니풍)을 모두 실었습니다. 122장은 Genspark로, 실패와 고친 그림 16장은 GPT 이미지로 만들었으며(2026-12-04), 요청문은 `docs/` 의 zip에 있습니다. 실험은 그림 없이도 모두 동작합니다.
 
-- 인형으로 직접 돌려 보기: 1~6부 끝에 그 부의 표정이나 자세를 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
+- 인형으로 직접 돌려 보기: 1~6부 끝에 그 부의 표정이나 자세를 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판과 여섯 외국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
 
 ## 빌드와 점검
 ```
